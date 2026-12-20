@@ -2,15 +2,15 @@
 
 # ✦ 星穹主题 · Starlight (`antigravity-theme-starlight`)
 
-**Google Antigravity `2.42.0+` 官方原生 `/theme` 插件 · 合规轻量版**
+**Google Antigravity `2.42.0+` 官方原生 `/theme` 插件 · 原生轻量版**
 
-> **📌 项目归属说明**：本仓库不是独立新坑，而是主力开源项目 **[`antigravity-starlight-suite`（反重力 · 星穹整合套件）](https://github.com/dqliming/antigravity-starlight-suite)** 针对 Antigravity `2.42.0+` 官方原生主题插件体系打包的 **「官方原生合规轻量版」**。
+> **📌 项目归属说明**：本仓库不是独立新坑，而是主力开源项目 **[`antigravity-starlight-suite`（反重力 · 星穹整合套件）](https://github.com/dqliming/antigravity-starlight-suite)** 针对 Antigravity `2.42.0+` 官方原生主题插件体系打包的 **「官方原生轻量版」**。
 >
 > **同样 MIT 开源免费**：想要**全屏通透玻璃、DSH 逐段气泡、60fps 动态星空 & 星爆巨彗星、动态输入栏微缩景观 & 五幕小动画、6 态猫娘桌宠、`Antigravity, GO!!!` 开机动画、简体中文汉化**，请直接前往满血主力仓库 👉 **[`dqliming/antigravity-starlight-suite`](https://github.com/dqliming/antigravity-starlight-suite)**！
 
 [![Parent Repo](https://img.shields.io/badge/主力满血仓-antigravity--starlight--suite-8b5cf6.svg)](https://github.com/dqliming/antigravity-starlight-suite)
 [![Antigravity](https://img.shields.io/badge/Antigravity-%E2%89%A52.42.0_官方原生插件-38bdf8.svg)](#3-秒安装指南)
-[![Zero CDP](https://img.shields.io/badge/运行方式-零_CDP_·_纯声明式_JSON-10b981.svg)](#合规轻量版-vs-满血主力版)
+[![Zero CDP](https://img.shields.io/badge/运行方式-零_CDP_·_纯声明式_JSON-10b981.svg)](#官方原生轻量版-vs-满血主力版)
 [![License: MIT](https://img.shields.io/badge/License-MIT_(仅原创代码)-7c5cff.svg)](./LICENSE)
 
 简体中文 | [English](./README.en.md)
@@ -29,11 +29,11 @@
 
 ---
 
-## ⚖️ 合规轻量版 vs 满血主力版
+## ⚖️ 官方原生轻量版 vs 满血主力版
 
 受限于 Antigravity 官方 `/theme` 纯声明式格式（禁止 JS 与动态交互），本仓库仅提供静态配色、代码高亮与官方原生壁纸槽位；**完整美学体验均位于同作者 MIT 开源主力仓**：
 
-| 特性维度 | 本仓 · 官方合规轻量版 (`antigravity-theme-starlight`) | 👉 满血主力版 ([`antigravity-starlight-suite`](https://github.com/dqliming/antigravity-starlight-suite)) |
+| 特性维度 | 本仓 · 官方原生轻量版 (`antigravity-theme-starlight`) | 👉 满血主力版 ([`antigravity-starlight-suite`](https://github.com/dqliming/antigravity-starlight-suite)) |
 | :--- | :---: | :---: |
 | **安装门槛** | 极简（仅放入 `plugins/` 点 `Apply`，零 CDP、零启动器） | 一键脚本 / Windows GUI 图形安装器（100% 零侵入官方文件） |
 | **开源免费（MIT）** | ✅ 完全免费 | ✅ 同样 MIT 完全免费 |
