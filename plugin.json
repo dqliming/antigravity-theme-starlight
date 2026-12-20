@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-theme-starlight",
+  "displayName": "星穹主题 · Starlight (官方轻量版)",
+  "description": "Official native theme plugin edition (Lite) of antigravity-starlight-suite: Twilight Velvet Star-Orbit (Dark) & Lavender Morning Cloud (Light) with WCAG AA purple-gold palettes, Prism syntax highlighting, and spotless wallpapers.",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "dqliming",
+    "url": "https://github.com/dqliming"
+  },
+  "homepage": "https://github.com/dqliming/antigravity-starlight-suite",
+  "repository": "https://github.com/dqliming/antigravity-theme-starlight"
+}

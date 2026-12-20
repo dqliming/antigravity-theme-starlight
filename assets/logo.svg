@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2a1d54"/>
+      <stop offset="55%" stop-color="#191336"/>
+      <stop offset="100%" stop-color="#110d24"/>
+    </linearGradient>
+    <linearGradient id="star" x1="64" y1="24" x2="64" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff4d6"/>
+      <stop offset="48%" stop-color="#ffd98e"/>
+      <stop offset="100%" stop-color="#c69eff"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="22" y1="30" x2="106" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe2a6" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#b794ff" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#8ec5ff" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#bg)" stroke="#b794ff" stroke-opacity="0.45" stroke-width="2.5"/>
+  <ellipse cx="64" cy="64" rx="40" ry="18" transform="rotate(-24 64 64)" stroke="url(#ring)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M64 26 C64 56 72 64 102 64 C72 64 64 72 64 102 C64 72 56 64 26 64 C56 64 64 56 64 26 Z" fill="url(#star)"/>
+  <circle cx="91" cy="39" r="3.4" fill="#fff2cc"/>
+  <circle cx="38" cy="87" r="2.4" fill="#b794ff"/>
+</svg>
